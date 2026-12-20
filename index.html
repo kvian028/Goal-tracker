@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Goal Progress Tracker</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="app">
@@ -17,7 +18,7 @@
       <div class="goal-title-row">
         <span class="goal-name" id="goalNameDisplay">Goal 1</span>
         <label class="color-picker-label" title="Pick bar color">
-          <input type="color" id="colorPicker" value="#4f46e5" />
+          <input type="color" id="colorPicker" value="#4f46e5">
         </label>
       </div>
 
@@ -71,15 +72,15 @@
       <h3 id="modalTitle">Set Your Goal</h3>
       <label>
         Goal Name
-        <input type="text" id="modalNameInput" placeholder="e.g. Goal 1, Savings..." />
+        <input type="text" id="modalNameInput" placeholder="e.g. Goal 1, Savings...">
       </label>
       <label>
         How much do you want? (Target)
-        <input type="number" id="modalTargetInput" placeholder="e.g. 500 or 1000" step="any" inputmode="decimal" />
+        <input type="number" id="modalTargetInput" placeholder="e.g. 500 or 1000" step="any" inputmode="decimal">
       </label>
       <label id="startingField">
         Starting amount (optional)
-        <input type="number" id="modalStartInput" placeholder="0" step="any" inputmode="decimal" />
+        <input type="number" id="modalStartInput" placeholder="0" step="any" inputmode="decimal">
       </label>
       <div class="modal-actions">
         <button class="modal-btn cancel" id="modalCancelBtn" type="button">Cancel</button>
