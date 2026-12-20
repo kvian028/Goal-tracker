@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Goal Progress Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="goal-tabs-wrapper" id="goalTabs"></div>
+
+    <div class="header">
+      <div class="goal-title-row">
+        <span class="goal-name" id="goalNameDisplay">Goal 1</span>
+        <label class="color-picker-label" title="Pick bar color">
+          <input type="color" id="colorPicker" value="#4f46e5" />
+        </label>
+      </div>
+
+      <div class="goal-text">
+        <span id="currentText">0</span> / <span id="goalText" class="goal-target">500</span>
+      </div>
+
+      <div class="completed-badge" id="completedBadge">Goal reached! Tap "+ New Goal" above</div>
+
+      <div class="sub-actions">
+        <button id="editGoalBtn" type="button">Edit goal</button>
+        <button id="resetBtn" type="button">Reset to 0</button>
+        <button id="deleteGoalBtn" type="button">Delete</button>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <div class="bar-track">
+        <div class="bar-fill" id="barFill"></div>
+      </div>
+      <div class="percent-follower" id="percentText">%0.00</div>
+    </div>
+
+    <div class="calculator">
+      <div class="display-row">
+        <div class="display-value" id="calcDisplay">0</div>
+        <button class="backspace-btn" id="backspaceBtn" type="button">⌫</button>
+      </div>
+
+      <div class="keypad">
+        <button class="key" data-num="1" type="button">1</button>
+        <button class="key" data-num="2" type="button">2</button>
+        <button class="key" data-num="3" type="button">3</button>
+        <button class="key" data-num="4" type="button">4</button>
+
+        <button class="key" data-num="5" type="button">5</button>
+        <button class="key" data-num="6" type="button">6</button>
+        <button class="key" data-num="7" type="button">7</button>
+        <button class="key" data-num="8" type="button">8</button>
+
+        <button class="key" data-num="9" type="button">9</button>
+        <button class="key" data-num="0" type="button">0</button>
+        <button class="key key-add" id="addBtn" type="button">add</button>
+        <button class="key" id="dotBtn" type="button">.</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="goalModal">
+    <div class="modal-card">
+      <h3 id="modalTitle">Set Your Goal</h3>
+      <label>
+        Goal Name
+        <input type="text" id="modalNameInput" placeholder="e.g. Goal 1, Savings..." />
+      </label>
+      <label>
+        How much do you want? (Target)
+        <input type="number" id="modalTargetInput" placeholder="e.g. 500 or 1000" step="any" inputmode="decimal" />
+      </label>
+      <label id="startingField">
+        Starting amount (optional)
+        <input type="number" id="modalStartInput" placeholder="0" step="any" inputmode="decimal" />
+      </label>
+      <div class="modal-actions">
+        <button class="modal-btn cancel" id="modalCancelBtn" type="button">Cancel</button>
+        <button class="modal-btn save" id="modalSaveBtn" type="button">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
